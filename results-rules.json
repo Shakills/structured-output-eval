@@ -1,0 +1,292 @@
+{
+  "backend": "rules",
+  "cases": 12,
+  "valid_outputs": 12,
+  "exact_matches": 9,
+  "exact_match_rate": 0.75,
+  "field_accuracy": {
+    "invoice_id": 1.0,
+    "total_minor": 0.75,
+    "currency": 0.75,
+    "due_date": 0.8333333333333334
+  },
+  "mean_latency_ms": 0.23,
+  "details": [
+    {
+      "id": "01",
+      "actual": {
+        "invoice_id": "INV-1001",
+        "total_minor": 11300,
+        "currency": "CAD",
+        "due_date": "2027-01-15"
+      },
+      "expected": {
+        "invoice_id": "INV-1001",
+        "total_minor": 11300,
+        "currency": "CAD",
+        "due_date": "2027-01-15"
+      },
+      "field_match": {
+        "invoice_id": true,
+        "total_minor": true,
+        "currency": true,
+        "due_date": true
+      },
+      "error": null,
+      "elapsed_ms": 1.85
+    },
+    {
+      "id": "02",
+      "actual": {
+        "invoice_id": "AB-429",
+        "total_minor": 4999,
+        "currency": "USD",
+        "due_date": "2027-02-01"
+      },
+      "expected": {
+        "invoice_id": "AB-429",
+        "total_minor": 4999,
+        "currency": "USD",
+        "due_date": "2027-02-01"
+      },
+      "field_match": {
+        "invoice_id": true,
+        "total_minor": true,
+        "currency": true,
+        "due_date": true
+      },
+      "error": null,
+      "elapsed_ms": 0.02
+    },
+    {
+      "id": "03",
+      "actual": {
+        "invoice_id": "INV-58",
+        "total_minor": 120430,
+        "currency": "EUR",
+        "due_date": "2027-03-22"
+      },
+      "expected": {
+        "invoice_id": "INV-58",
+        "total_minor": 120430,
+        "currency": "EUR",
+        "due_date": "2027-03-22"
+      },
+      "field_match": {
+        "invoice_id": true,
+        "total_minor": true,
+        "currency": true,
+        "due_date": true
+      },
+      "error": null,
+      "elapsed_ms": 0.01
+    },
+    {
+      "id": "04",
+      "actual": {
+        "invoice_id": "INV-091",
+        "total_minor": 0,
+        "currency": "GBP",
+        "due_date": "2027-01-31"
+      },
+      "expected": {
+        "invoice_id": "INV-091",
+        "total_minor": 0,
+        "currency": "GBP",
+        "due_date": "2027-01-31"
+      },
+      "field_match": {
+        "invoice_id": true,
+        "total_minor": true,
+        "currency": true,
+        "due_date": true
+      },
+      "error": null,
+      "elapsed_ms": 0.08
+    },
+    {
+      "id": "05",
+      "actual": {
+        "invoice_id": "INV-600",
+        "total_minor": null,
+        "currency": null,
+        "due_date": null
+      },
+      "expected": {
+        "invoice_id": "INV-600",
+        "total_minor": 30050,
+        "currency": "CAD",
+        "due_date": "2027-03-12"
+      },
+      "field_match": {
+        "invoice_id": true,
+        "total_minor": false,
+        "currency": false,
+        "due_date": false
+      },
+      "error": null,
+      "elapsed_ms": 0.01
+    },
+    {
+      "id": "06",
+      "actual": {
+        "invoice_id": "INV-551",
+        "total_minor": null,
+        "currency": null,
+        "due_date": null
+      },
+      "expected": {
+        "invoice_id": "INV-551",
+        "total_minor": null,
+        "currency": null,
+        "due_date": null
+      },
+      "field_match": {
+        "invoice_id": true,
+        "total_minor": true,
+        "currency": true,
+        "due_date": true
+      },
+      "error": null,
+      "elapsed_ms": 0.01
+    },
+    {
+      "id": "07",
+      "actual": {
+        "invoice_id": "Q-332",
+        "total_minor": null,
+        "currency": null,
+        "due_date": "2027-04-06"
+      },
+      "expected": {
+        "invoice_id": "Q-332",
+        "total_minor": 7000,
+        "currency": "USD",
+        "due_date": "2027-04-06"
+      },
+      "field_match": {
+        "invoice_id": true,
+        "total_minor": false,
+        "currency": false,
+        "due_date": true
+      },
+      "error": null,
+      "elapsed_ms": 0.01
+    },
+    {
+      "id": "08",
+      "actual": {
+        "invoice_id": "INV-4001",
+        "total_minor": 9500,
+        "currency": "CAD",
+        "due_date": null
+      },
+      "expected": {
+        "invoice_id": "INV-4001",
+        "total_minor": 9500,
+        "currency": "CAD",
+        "due_date": null
+      },
+      "field_match": {
+        "invoice_id": true,
+        "total_minor": true,
+        "currency": true,
+        "due_date": true
+      },
+      "error": null,
+      "elapsed_ms": 0.01
+    },
+    {
+      "id": "09",
+      "actual": {
+        "invoice_id": "INV-77",
+        "total_minor": 2500,
+        "currency": "USD",
+        "due_date": "2027-05-11"
+      },
+      "expected": {
+        "invoice_id": "INV-77",
+        "total_minor": 2500,
+        "currency": "USD",
+        "due_date": "2027-05-11"
+      },
+      "field_match": {
+        "invoice_id": true,
+        "total_minor": true,
+        "currency": true,
+        "due_date": true
+      },
+      "error": null,
+      "elapsed_ms": 0.71
+    },
+    {
+      "id": "10",
+      "actual": {
+        "invoice_id": "INV-93",
+        "total_minor": 9995,
+        "currency": "EUR",
+        "due_date": "2027-06-03"
+      },
+      "expected": {
+        "invoice_id": "INV-93",
+        "total_minor": 9995,
+        "currency": "EUR",
+        "due_date": "2027-06-03"
+      },
+      "field_match": {
+        "invoice_id": true,
+        "total_minor": true,
+        "currency": true,
+        "due_date": true
+      },
+      "error": null,
+      "elapsed_ms": 0.02
+    },
+    {
+      "id": "11",
+      "actual": {
+        "invoice_id": "A102",
+        "total_minor": null,
+        "currency": null,
+        "due_date": null
+      },
+      "expected": {
+        "invoice_id": "A102",
+        "total_minor": 12900,
+        "currency": "CAD",
+        "due_date": "2027-01-09"
+      },
+      "field_match": {
+        "invoice_id": true,
+        "total_minor": false,
+        "currency": false,
+        "due_date": false
+      },
+      "error": null,
+      "elapsed_ms": 0.01
+    },
+    {
+      "id": "12",
+      "actual": {
+        "invoice_id": null,
+        "total_minor": null,
+        "currency": null,
+        "due_date": null
+      },
+      "expected": {
+        "invoice_id": null,
+        "total_minor": null,
+        "currency": null,
+        "due_date": null
+      },
+      "field_match": {
+        "invoice_id": true,
+        "total_minor": true,
+        "currency": true,
+        "due_date": true
+      },
+      "error": null,
+      "elapsed_ms": 0.01
+    }
+  ]
+}
